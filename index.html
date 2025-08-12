@@ -1,0 +1,245 @@
+<!--
+Single-file static website (index.html)
+Instructions:
+- Edit the placeholder text inside <!-- EDIT HERE --> comments
+- Replace the email in the contact section if needed
+- To publish on GitHub Pages:
+  1. Create a new GitHub repository (public), e.g., `riccardo-marin-website`.
+  2. Add this index.html file to the repository (root).
+  3. In the repo settings, enable GitHub Pages: Branch `main` (or `gh-pages`) and root `/`.
+  4. Your site will be available at `https://<your-username>.github.io/<repo-name>/`.
+
+This single file includes responsive CSS, accessibility-friendly markup, and smooth scrolling.
+-->
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Riccardo Marin — CV</title>
+  <meta name="description" content="Online CV and portfolio. Placeholder content—edit in GitHub." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    /* Palette & variables inspired by the reference site */
+    :root{
+      --bg: #f7f6f4; /* soft off-white */
+      --card: #ffffff;
+      --muted: #8b8b8b;
+      --accent: #bdaaa3; /* dusty pastel */
+      --accent-2: #e9e5e2;
+      --ink: #141414;
+      --maxw: 900px;
+      --mono: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;}
+    body{
+      margin:0;
+      font-family:var(--mono);
+      background:var(--bg);
+      color:var(--ink);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+      padding:48px 20px;
+    }
+    .site{
+      max-width:var(--maxw);
+      margin:0 auto;
+    }
+    header{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      margin-bottom:36px;\    }
+    .brand{
+      font-weight:800;
+      letter-spacing:0.04em;
+      font-size:20px;
+    }
+    nav{display:flex;gap:18px;align-items:center}
+    nav a{
+      text-decoration:none;
+      color:var(--muted);
+      font-size:14px;
+      text-transform:uppercase;
+      font-weight:600;
+      letter-spacing:0.12em;
+    }
+    nav a:hover{color:var(--ink)}
+    .hero{
+      display:grid;
+      grid-template-columns:1fr auto;
+      gap:24px;
+      align-items:start;\      margin-bottom:36px;
+    }
+    .intro{
+      background:linear-gradient(180deg,var(--card),var(--accent-2));
+      padding:28px;
+      border-radius:12px;
+      box-shadow:0 6px 16px rgba(20,20,20,0.04);
+    }
+    .intro h1{
+      margin:0 0 8px 0;
+      font-size:28px;
+      font-weight:800;
+    }
+    .intro p{margin:0;color:var(--muted)}
+    .side-cta{
+      text-align:right;
+      font-size:14px;
+    }
+    .link-button{
+      display:inline-block;
+      padding:10px 14px;
+      border-radius:10px;
+      background:transparent;
+      border:1px solid var(--accent-2);
+      color:var(--ink);
+      text-decoration:none;
+      font-weight:600;
+    }
+    section{margin:44px 0;padding:6px 0}
+    h2{
+      margin:0 0 18px 0;
+      font-size:12px;
+      text-transform:uppercase;
+      letter-spacing:0.18em;
+      color:var(--muted);
+      font-weight:700;
+    }
+    .card{
+      background:var(--card);
+      padding:22px;
+      border-radius:10px;
+      box-shadow:0 4px 14px rgba(20,20,20,0.04);
+    }
+    .projects .item{padding:12px 0;border-bottom:1px solid var(--accent-2)}
+    .projects .item:last-child{border-bottom:none}
+    .item h3{margin:0;font-size:16px;font-weight:700}
+    .item p{margin:6px 0 0 0;color:var(--muted)}
+    .two-cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+
+    footer{margin-top:40px;color:var(--muted);font-size:13px;text-align:center}
+
+    /* responsive */
+    @media (max-width:720px){
+      .hero{grid-template-columns:1fr}
+      .two-cols{grid-template-columns:1fr}
+      nav{display:none}
+      header{align-items:flex-start}
+      body{padding:28px 16px}
+    }
+    /* smooth anchor focus */
+    :target{scroll-margin-top:70px}
+  </style>
+</head>
+<body>
+  <div class="site">
+    <header>
+      <div class="brand">Riccardo Marin</div>
+      <nav aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#publications">Publications</a>
+        <a href="#talks">Talks</a>
+        <a href="#teaching">Teaching</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about" class="hero">
+        <div class="intro card">
+          <h1><!-- EDIT HERE: name/title -->Riccardo Marin</h1>
+          <p><!-- EDIT HERE: short bio/affiliation -->Assistant Professor / Researcher — Placeholder affiliation. I work on materials chemistry, nanoscience, and optical spectroscopy. This is a compact online CV ready to edit.
+          </p>
+        </div>
+        <div class="side-cta">
+          <div style="margin-bottom:10px;color:var(--muted);">Quick links</div>
+          <a class="link-button" href="#projects">Projects</a>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+        <div class="card projects">
+          <!-- EDIT HERE: Replace these with your projects -->
+          <div class="item">
+            <h3>Project Title 1</h3>
+            <p>Short description of the project, your role, and key outcomes. Useful for proposals and CV references.</p>
+          </div>
+          <div class="item">
+            <h3>Project Title 2</h3>
+            <p>Short description of another project. Add more items as needed.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="publications">
+        <h2>Publications</h2>
+        <div class="card">
+          <!-- EDIT HERE: Add your publications list. Use simple paragraphs or an ordered list. -->
+          <ol style="margin:0;padding-left:18px;color:var(--muted)">
+            <li><strong>Author et al.</strong> (Year). Title. Journal. DOI</li>
+            <li><strong>Author et al.</strong> (Year). Title. Journal. DOI</li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="talks">
+        <h2>Talks</h2>
+        <div class="card two-cols">
+          <div>
+            <h3>Invited Talk — Institution</h3>
+            <p class="muted">Short description or year.</p>
+          </div>
+          <div>
+            <h3>Conference Talk — Event</h3>
+            <p class="muted">Short description or year.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="teaching">
+        <h2>Teaching</h2>
+        <div class="card">
+          <p><!-- EDIT HERE: teaching summary -->
+            Courses taught, supervision, and educational activities. Example: "Spectroscopy (Master's), Lab supervision, Student projects." 
+          </p>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <div class="card">
+          <p>If you'd like to get in touch, email me at <a href="mailto:riccardo.marin@unive.it">riccardo.marin@unive.it</a>.</p>
+          <p style="margin-top:6px;color:var(--muted)">Alternatively, link to your ORCID or personal profiles here.</p>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div>Built with ❤️ · Minimal static site — edit <code>index.html</code> to update content.</div>
+    </footer>
+  </div>
+
+  <script>
+    // Smooth scroll for same-page anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(function(anchor){
+      anchor.addEventListener('click', function(e){
+        var href = this.getAttribute('href');
+        if(href.length > 1){
+          e.preventDefault();
+          var el = document.querySelector(href);
+          if(el) el.scrollIntoView({behavior:'smooth', block:'start'});
+          history.pushState(null,'',href);
+        }
+      });
+    });
+  </script>
+</body>
+</html>
